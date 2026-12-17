@@ -7,7 +7,7 @@ A Foundry VTT module for running the **Reign of the Weredragon** campaign frame 
 ## Requirements
 
 - [**Foundry VTT**](https://foundryvtt.com/) v14
-- [**Daggerheart**](https://foundryborne.online/) system 2.12 or later
+- [**Daggerheart**](https://foundryborne.online/) system 2.13.1 or later (Hope & Fear needs it)
 - [**Daggerheart: Hope & Fear**](https://www.foundryvtt.store/products/daggerheart-hope-and-fear) module (`daggerheart-hope-and-fear`): provides the art (Forlorne, the weredrake, the Astromancer, Lady Lavender's Longsword, the Zoetrope) and the rulebook pages this module links to. This module doesn't include any of that art.
 - Optional: [**Dice So Nice**](https://foundryvtt.com/packages/dice-so-nice) for 3D dice in both apps
 
