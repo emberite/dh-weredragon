@@ -1,14 +1,14 @@
 # Weredragon: Reign of the Weredragon
 
-A Foundry VTT module for running the **Reign of the Weredragon** campaign frame from *Daggerheart: Hope & Fear*. The whole table builds Forlorne Lykona together with the **Villain Builder** and receives the Astromancer's **Night Sky Reading**. The GM gets compendiums for the weredragon queen, her weredrakes, the two curses and the curse-breaking Keys to Victory.
+A Foundry VTT module for running the **Reign of the Weredragon** campaign frame from *Daggerheart: Hope & Fear*. The whole table builds Forlorne Lykona together with the **Villain Builder** and receives the Astromancer's **Night Sky Reading**. The GM runs the weredragon queen, her weredrakes and the curse-breaking Keys to Victory from the official Hope & Fear compendiums, with the book art, a smoother Transform and working curse breakers, and gets a compendium for the two curses.
 
 ![The Astromancer's revelations](docs/screenshots/07-sky-revelations-v2.webp)
 
 ## Requirements
 
 - [**Foundry VTT**](https://foundryvtt.com/) v14
-- [**Daggerheart**](https://foundryborne.online/) system 2.13.1 or later (Hope & Fear needs it)
-- [**Daggerheart: Hope & Fear**](https://www.foundryvtt.store/products/daggerheart-hope-and-fear) module (`daggerheart-hope-and-fear`): provides the art (Forlorne, the weredrake, the Astromancer, Lady Lavender's Longsword, the Zoetrope) and the rulebook pages this module links to. This module doesn't include any of that art.
+- [**Daggerheart**](https://foundryborne.online/) system 2.14.0 or later
+- [**Daggerheart: Hope & Fear**](https://www.foundryvtt.store/products/daggerheart-hope-and-fear) module (`daggerheart-hope-and-fear`) **0.1.1 or later**: provides Forlorne Lykona and the weredrake (its **Adversaries** compendium), Lady Lavender's Longsword and the Zoetrope of the Bright Bacchanal (its campaign frame items), the art (Forlorne, the weredrake, the Astromancer, Lady Lavender's Longsword, the Zoetrope) and the rulebook pages this module links to. This module doesn't include any of that art. With an older Hope & Fear the GM gets a warning to update it.
 - Optional: [**Dice So Nice**](https://foundryvtt.com/packages/dice-so-nice) for 3D dice in both apps
 
 This module conflicts with the other campaign frame modules (`dh-hotpot`, `dh-5banners`, `dh-horizon`). Run one campaign frame at a time.
@@ -50,7 +50,7 @@ The Astromancer's reading of the five revelations.
    - **First revelation:** each player whispers a secret Forlorne is hiding. The secrets land on a GM-only journal page, for the GM to pick one between sessions.
    - **Second revelation:** the powerful ally's pool of 3 Hope, which players spend by clicking. The GM refills it for each new scene with Forlorne.
    - **Fifth revelation:** a checklist (secret, ally, both keys). With all four, Forlorne appears alone, without Feed on Fear and Terrifying.
-   - The Keys to Victory link to their items: the system's SRD equipment, or this module's items for Lady Lavender's Longsword, the Zoetrope and the Stag Knight's Bramble Sword.
+   - The Keys to Victory link to their items: the system's SRD equipment, Hope & Fear's Lady Lavender's Longsword and Zoetrope, or this module's Stag Knight's Bramble Sword.
 
 | | |
 |---|---|
@@ -63,26 +63,31 @@ The reading journal: one page per revelation, here Key to Victory 1 with the Zoe
 
 ### Compendiums
 
-![Forlorne Lykona's Dragon Form](docs/screenshots/08-forlorne-v2.webp)
+![Forlorne's Dragon Form from Hope & Fear, with the book art](docs/screenshots/08-forlorne-v3.webp)
+
+Forlorne Lykona (her framework, **Faun Form** and **Dragon Form**) and the **Weredrake** are the official actors in Hope & Fear's **Adversaries** compendium. They ship with generic art; this module gives them the book art as portrait and token, in the compendium and on every copy imported into the world (following the world's **Compendium Art** choices for Hope & Fear). The same goes for **Lady Lavender's Longsword** and the **Zoetrope of the Bright Bacchanal** in Hope & Fear's campaign frame items: they get the book art, and every copy gets its curse-breaking action (**Curse Breaker**, **Light the Zoetrope**), which the official items don't have. World copies made while this module was off get the book art and the action when the GM loads the world; art someone chose is left alone.
 
 Under **Reign of the Weredragon** in the compendium sidebar, behind the campaign frame's cover art:
 
-- **Weredragon Adversaries:** Forlorne Lykona in her **Faun Form** and **Dragon Form** (Tier 4 Solo, sharing her framework of HP, Stress, Experiences, Relentless (4), Transform and Feed on Fear), and the **Weredrake** (Tier 1 Standard).
-- **Weredragon Items:** Lady Lavender's Longsword (Tier 3), the Zoetrope of the Bright Bacchanal, and the Stag Knight's Bramble Sword (Advanced Cutlass statistics).
+- **Weredragon Items:** the Stag Knight's Bramble Sword (Advanced Cutlass statistics).
 - **Weredragon Curses:** the **Weredrake Curse** and the **Petrified Curse** as features you can drop on a character or adversary.
 
 ### Curses and automation
 
-- The two curses are also **status conditions** in the token HUD. Forlorne's **Breath Weapon** and **Stone-Cold Gaze** apply them through the system's effect buttons. The Petrified Curse also makes the target Restrained and Vulnerable and adds +10 to their damage thresholds.
+- The two curses are also **status conditions** in the token HUD. Forlorne's **Breath Weapon** and **Stone-Cold Gaze** apply them through the system's effect buttons: the module marks the official features' curse effects with these conditions. The Petrified Curse also makes the target Restrained and Vulnerable and adds +10 to their damage thresholds.
 - While cursed, a token takes the **weredrake's shape** or **turns the color of stone**. Clearing the curse restores it.
 - Using **Curse Breaker** (Lady Lavender's Longsword) or **Light the Zoetrope** clears every curse on your targeted creatures and posts a chat message.
-- Using Forlorne's **Transform** swaps her token between her Faun Form and Dragon Form. She keeps the HP and Stress she has marked and her conditions, and her token is resized around its center. The other form is imported from the compendium the first time it's needed.
+- Forlorne's **Transform** feature (the system's transform action on the official forms) swaps her token between her Faun Form and Dragon Form, keeping the HP and Stress she has marked and her conditions. This module grows or shrinks her token around its center and announces the change in chat. `game.modules.get('dh-weredragon').api.transform(token)` swaps the forms without the feature. Daggerheart 2.14.0 charges a transform's cost (Forlorne's 1 Stress) only after the swap, on the form she left, so the Stress was lost with an error; this module pays it before the swap instead. The fix switches itself off from system 2.14.1.
 
 Each automation can be turned off in the module settings.
 
+### Upgrading from 0.1.0
+
+Version 0.1.0 had its own **Weredragon Adversaries** compendium and its own Lady Lavender's Longsword and Zoetrope. They are gone; their links (for example the Weredrake in the Breath Weapon of an imported Dragon Form, or a Key to Victory in an older reading journal) now open the official documents. Forlorne actors you imported from 0.1.0 keep working, and their Transform swaps to the official other form. Longswords and Zoetropes already on characters keep breaking curses.
+
 ## Development
 
-The compendiums are built from `data/packs.mjs`:
+The items and curses compendiums are built from `data/packs.mjs` (the adversaries, the Longsword and the Zoetrope are Hope & Fear's):
 
 ```sh
 npm install

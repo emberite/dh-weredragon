@@ -3,7 +3,7 @@
  * GM-only page) and the table's portrait of Forlorne from the Villain Builder.
  */
 import { ART, HF_PAGES, L, MODULE_ID } from './constants.mjs';
-import { ITEM_IDS, PROMPTS, REVELATIONS } from './data.mjs';
+import { ITEM_UUIDS, PROMPTS, REVELATIONS } from './data.mjs';
 import { handle } from './relay.mjs';
 import { chosen } from './state.mjs';
 
@@ -53,12 +53,12 @@ export function revelationEntryHTML(entry) {
     return `<strong class="ns-entry-name">${name}</strong>${entry.text ? ` <span class="ns-entry-text">${esc(entry.text)}</span>` : ''}`;
 }
 
-/** Art of this module's own Keys to Victory, shown on their revelation page. */
-const KEY_ART = { [ITEM_IDS.longsword]: ART.sword, [ITEM_IDS.zoetrope]: ART.zoetrope };
+/** Book art of the Longsword and the Zoetrope, shown on their revelation page. */
+const KEY_ART = { [ITEM_UUIDS.longsword]: ART.sword, [ITEM_UUIDS.zoetrope]: ART.zoetrope };
 
 /** One journal page of the reading: the revelation's entry, its item and its rule. */
 export function revelationPageHTML(key, index, entry) {
-    const art = Object.entries(KEY_ART).find(([id]) => entry?.uuid?.endsWith(id))?.[1];
+    const art = KEY_ART[entry?.uuid];
     return [
         `<p><em>${L(`Sky.Ordinal.${index + 1}`)}</em></p>`,
         art ? `<img src="${art}" alt="" style="float: right; max-width: 35%; max-height: 320px; margin: 0 0 8px 12px; border: none" />` : '',

@@ -8,7 +8,8 @@
         "Summon": "Show to everyone",
         "Summoned": "Opened for everyone at the table.",
         "Notify": {
-            "NoHopeAndFear": "Reign of the Weredragon uses the art of the Daggerheart: Hope & Fear module (daggerheart-hope-and-fear). Activate it to see the art."
+            "NoHopeAndFear": "Reign of the Weredragon uses the art of the Daggerheart: Hope & Fear module (daggerheart-hope-and-fear). Activate it to see the art.",
+            "NoAdversaries": "Reign of the Weredragon uses Forlorne Lykona, the weredrake, Lady Lavender's Longsword and the Zoetrope of the Bright Bacchanal from Daggerheart: Hope & Fear 0.1.1 or later. This Hope & Fear doesn't have them yet: update it."
         },
         "Settings": {
             "CurseConditions": {
@@ -20,8 +21,8 @@
                 "Hint": "A creature under the Weredrake Curse takes the shape of a weredrake, and one under the Petrified Curse turns the color of stone. Clearing the curse restores the token."
             },
             "Transform": {
-                "Name": "Forlorne transforms her token",
-                "Hint": "Using Forlorne's Transform feature swaps her token between her Faun Form and Dragon Form, keeping her marked HP and Stress."
+                "Name": "Forlorne's Transform: resize in place and announce",
+                "Hint": "When Forlorne's token swaps between her Faun Form and Dragon Form, it grows or shrinks around its center and the change is announced in chat."
             },
             "RollsToChat": {
                 "Name": "Post app rolls to chat",
@@ -67,8 +68,12 @@
             "NoneCursed": "None of your targets is cursed.",
             "Broken": "{item} breaks the curse on {names}."
         },
+        "Breaker": {
+            "Longsword": "Curse Breaker",
+            "Zoetrope": "Light the Zoetrope"
+        },
         "Transform": {
-            "Missing": "Forlorne's other form isn't in the Weredragon Adversaries compendium.",
+            "Missing": "Forlorne's other form isn't in the Hope & Fear adversaries compendium (Hope & Fear 0.1.1 or later).",
             "NotForlorne": "Only Forlorne Lykona can transform like this.",
             "SelectToken": "Select Forlorne's token first.",
             "NoToken": "Forlorne needs a token on the scene to transform.",

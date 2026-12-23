@@ -1,16 +1,16 @@
 /**
  * Tables of the Reign of the Weredragon campaign frame (Daggerheart: Hope & Fear, chapter 4).
  */
-import { MODULE_ID } from './constants.mjs';
+import { KEY_ITEM, MODULE_ID } from './constants.mjs';
 
 const SYS = (pack, id) => `Compendium.daggerheart.${pack}.Item.${id}`;
 const OWN = id => `Compendium.${MODULE_ID}.weredragon-items.Item.${id}`;
 
-/** Item ids in this module's items compendium (kept stable by tools/build-packs.mjs). */
-export const ITEM_IDS = {
-    longsword: 'dhwdLavenderSwrd',
-    zoetrope: 'dhwdZoetrope0000',
-    bramble: 'dhwdBrambleSword'
+/** The Keys to Victory from Hope & Fear's campaign frame items, and this module's Bramble Sword. */
+export const ITEM_UUIDS = {
+    longsword: KEY_ITEM.longsword,
+    zoetrope: KEY_ITEM.zoetrope,
+    bramble: OWN('dhwdBrambleSword')
 };
 
 /** The five revelations of the Astromancer's reading, in order. */
@@ -59,7 +59,7 @@ export const NIGHT_SKY = [
             place: 'The Whelvewood'
         },
         key1: { name: 'Enlighten Relic', text: 'From a landmark in the Whelvewood.', place: 'The Whelvewood', uuid: SYS('loot', 'vSGx1f9SYUiA29L3') },
-        key2: { name: 'Lady Lavender’s Longsword', text: 'From Knightstead.', place: 'Knightstead', uuid: OWN(ITEM_IDS.longsword), unique: true },
+        key2: { name: 'Lady Lavender’s Longsword', text: 'From Knightstead.', place: 'Knightstead', uuid: ITEM_UUIDS.longsword, unique: true },
         showdown: { name: 'Nwarlyth', place: 'Nwarlyth' }
     },
     {
@@ -70,7 +70,7 @@ export const NIGHT_SKY = [
             place: 'Knightstead'
         },
         key1: { name: 'Ring of Unbreakable Resolve', text: 'Buried in the ruins of Vexstone Abbey.', place: 'Vexstone Abbey', uuid: SYS('loot', 'kn71qCQY0DnjmQBJ') },
-        key2: { name: 'Stag Knight’s Bramble Sword', text: 'From the Starlance Grove (uses Advanced Cutlass statistics).', place: 'Starlance Grove', uuid: OWN(ITEM_IDS.bramble) },
+        key2: { name: 'Stag Knight’s Bramble Sword', text: 'From the Starlance Grove (uses Advanced Cutlass statistics).', place: 'Starlance Grove', uuid: ITEM_UUIDS.bramble },
         showdown: { name: 'Stillwater Lake', place: 'Stillwater Lake' }
     },
     {
@@ -91,7 +91,7 @@ export const NIGHT_SKY = [
             text: 'Forlorne’s twin sister, lost in a fire when she was eleven. She haunts Witch’s End as a charred skeleton wrapped in an ashen shroud.',
             place: 'Witch’s End'
         },
-        key1: { name: 'The Zoetrope of the Bright Bacchanal', text: 'Hidden at Witch’s End.', place: 'Witch’s End', uuid: OWN(ITEM_IDS.zoetrope), unique: true },
+        key1: { name: 'The Zoetrope of the Bright Bacchanal', text: 'Hidden at Witch’s End.', place: 'Witch’s End', uuid: ITEM_UUIDS.zoetrope, unique: true },
         key2: { name: 'Magus Revolver', text: 'Smuggled into Nightshade by a clandestine organization.', place: 'Nightshade', uuid: SYS('weapons', 'jGykNGQiKm63tCiE') },
         showdown: { name: 'Witch’s End', place: 'Witch’s End' }
     }

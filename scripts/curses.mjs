@@ -40,6 +40,26 @@ export function registerCurseStatuses() {
     );
 }
 
+/**
+ * The curse effects of the official Breath Weapon and Stone-Cold Gaze (Hope & Fear adversaries), by
+ * "<feature id>.ActiveEffect.<effect id>". They carry no curse status of their own.
+ */
+const OFFICIAL_CURSES = {
+    '4rpNZOnDpHGowgEU.ActiveEffect.WGk9XqzMndMO4dnz': CURSE.weredrake,
+    'Pgr2KzHUUVzfY4rB.ActiveEffect.jnhq0HyRZ2pdGFBj': CURSE.petrified
+};
+
+/** Give the curse effects of the official features our curse status, so curse visuals and breakers see them. */
+export function registerOfficialCurses() {
+    Hooks.on('preCreateActiveEffect', effect => {
+        const origin = effect.origin ?? '';
+        const key = Object.keys(OFFICIAL_CURSES).find(k => origin.endsWith(`.Item.${k}`));
+        if (!key || !(effect.parent instanceof Actor)) return;
+        const status = OFFICIAL_CURSES[key];
+        effect.updateSource({ statuses: [...new Set([...effect.statuses, status])] });
+    });
+}
+
 /* ------------------------------------------------------------------ */
 /*  Clearing curses                                                   */
 /* ------------------------------------------------------------------ */
@@ -144,7 +164,7 @@ async function syncVisuals(actor) {
             look.stone = false;
         }
         if (!Object.keys(update).length) continue;
-        if (!look.drake && !look.stone) update[`flags.${MODULE_ID}.-=curseLook`] = null;
+        if (!look.drake && !look.stone) update[`flags.${MODULE_ID}.curseLook`] = _del;
         else update[`flags.${MODULE_ID}.curseLook`] = look;
         await token.update(update);
     }

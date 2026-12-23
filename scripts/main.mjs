@@ -3,8 +3,9 @@ import { listen, registerRelay } from './relay.mjs';
 import { onStoreChange, registerStores } from './store.mjs';
 import { NightSkyReading } from './night-sky.mjs';
 import { VillainBuilder } from './villain-builder.mjs';
-import { clearCurses, clearCursesFrom, registerCurseBreakers, registerCurseStatuses, registerCurseVisuals } from './curses.mjs';
-import { registerTransform, transform } from './transform.mjs';
+import { clearCurses, clearCursesFrom, registerCurseBreakers, registerCurseStatuses, registerCurseVisuals, registerOfficialCurses } from './curses.mjs';
+import { applyOfficialArt, checkOfficialPacks, refreshWorldCopies, registerOfficialItems, registerRedirects } from './official.mjs';
+import { payTransformCostFirst, registerTransform, transform } from './transform.mjs';
 import './journal.mjs';
 
 const apps = { nightSky: null, villain: null };
@@ -73,6 +74,7 @@ Hooks.once('init', () => {
     loadStyles();
     registerSettings();
     registerStores();
+    registerRedirects();
     game.modules.get(MODULE_ID).api = {
         openNightSky,
         openVillainBuilder,
@@ -83,13 +85,21 @@ Hooks.once('init', () => {
 });
 
 // The system sets its conditions in "setup"; ours go after them.
-Hooks.once('setup', () => registerCurseStatuses());
+Hooks.once('setup', () => {
+    registerCurseStatuses();
+    applyOfficialArt();
+    // Before any action builds its workflow (it binds each step's function once).
+    payTransformCostFirst();
+});
 
 Hooks.once('ready', () => {
     registerRelay();
     registerCurseVisuals();
     registerCurseBreakers();
-    if (game.settings.get(MODULE_ID, 'transform')) registerTransform();
+    registerOfficialCurses();
+    registerTransform();
+    registerOfficialItems();
+    applyOfficialArt();
     listen('open', ({ app }) => openApp(app));
     onStoreChange(key => {
         if (apps[key]?.rendered) apps[key].render();
@@ -97,6 +107,8 @@ Hooks.once('ready', () => {
     if (game.user.isGM && !game.modules.get(HF_ID)?.active) {
         ui.notifications.warn(L('Notify.NoHopeAndFear'), { permanent: true });
     }
+    checkOfficialPacks();
+    refreshWorldCopies().catch(err => console.warn(`${MODULE_ID} | official documents`, err));
 });
 
 // Whispered secrets live on a GM-only journal page: refresh the GM's reading when one arrives.

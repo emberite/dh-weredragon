@@ -4,7 +4,7 @@
   "type": "feature",
   "img": "icons/magic/earth/strike-body-stone-crumble.webp",
   "system": {
-    "description": "<p>Forlorne’s “Stone-Cold Gaze” turns creatures and their equipment to stone.</p><p>Until this condition is cleared, the target and the equipment they’re wearing or carrying turn to stone. While under the <em>Petrified Curse</em>, the target is <em>Restrained</em> and <em>Vulnerable</em>, can’t act, and gains a <strong>+10</strong> bonus to their damage thresholds.</p><p>A Cursed condition can be cleared only by magic from a spell, ritual, magic item, location, supernatural occurrence, higher power, or some combination of these options. Lady Lavender’s Longsword and the Zoetrope of the Bright Bacchanal both end curses.</p>",
+    "description": "<p>Forlorne’s “Stone-Cold Gaze” turns creatures and their equipment to stone.</p><p>Until this condition is cleared, the target and the equipment they’re wearing or carrying turn to stone. While under the <em>Petrified Curse</em>, the target is <em>Restrained</em> and <em>Vulnerable</em>, can’t act, and gains a <strong>+10</strong> bonus to their damage thresholds.</p><p>A Cursed condition can be cleared only by magic from a spell, ritual, magic item, location, supernatural occurrence, higher power, or some combination of these options. @UUID[Compendium.daggerheart-hope-and-fear.campaign-frame-items.Item.4wNZ6cYETCh8GBVc]{Lady Lavender’s Longsword} and the @UUID[Compendium.daggerheart-hope-and-fear.campaign-frame-items.Item.NL5ra3EcDfyhg1y8]{Zoetrope of the Bright Bacchanal} both end curses.</p>",
     "featureForm": "passive",
     "actions": {},
     "resource": null,

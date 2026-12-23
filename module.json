@@ -1,7 +1,7 @@
 {
   "id": "dh-weredragon",
   "title": "Weredragon: Reign of the Weredragon",
-  "description": "Table tools for the Reign of the Weredragon campaign frame of Daggerheart: Hope & Fear. Build Forlorne Lykona together with the Villain Builder, hold the Astromancer's Night Sky Reading with the whole table, and run the weredragon queen, her weredrakes, the curses and the curse-breaking Keys to Victory from compendiums. Uses the art of the Daggerheart: Hope & Fear module.",
+  "description": "Table tools for the Reign of the Weredragon campaign frame of Daggerheart: Hope & Fear. Build Forlorne Lykona together with the Villain Builder, hold the Astromancer's Night Sky Reading with the whole table, and run the weredragon queen, her weredrakes and the curse-breaking Keys to Victory from Hope & Fear's compendiums, with their book art, the curses they cast and the curses they break. The curses come in a compendium. Uses the art of the Daggerheart: Hope & Fear module.",
   "version": "0.1.0",
   "compatibility": {
     "minimum": "14",
@@ -26,7 +26,8 @@
         "id": "daggerheart",
         "type": "system",
         "compatibility": {
-          "minimum": "2.13.1"
+          "minimum": "2.14.0",
+          "verified": "2.14.0"
         }
       }
     ],
@@ -35,9 +36,9 @@
         "id": "daggerheart-hope-and-fear",
         "type": "module",
         "compatibility": {
-          "minimum": "0.1.0"
+          "minimum": "0.1.1"
         },
-        "reason": "Provides the Reign of the Weredragon art (Forlorne, the weredrake, the Astromancer, the Keys to Victory) and the rulebook pages this module links to. Get it at https://www.foundryvtt.store/products/daggerheart-hope-and-fear"
+        "reason": "Provides Forlorne Lykona and the weredrake (its adversaries compendium), Lady Lavender's Longsword and the Zoetrope of the Bright Bacchanal (its campaign frame items), the Reign of the Weredragon art and the rulebook pages this module links to. Version 0.1.1 or later. Get it at https://www.foundryvtt.store/products/daggerheart-hope-and-fear"
       }
     ],
     "recommends": [
@@ -77,17 +78,6 @@
   ],
   "packs": [
     {
-      "name": "weredragon-adversaries",
-      "label": "Weredragon Adversaries",
-      "type": "Actor",
-      "system": "daggerheart",
-      "path": "packs/weredragon-adversaries",
-      "ownership": {
-        "PLAYER": "NONE",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
       "name": "weredragon-items",
       "label": "Weredragon Items",
       "type": "Item",
@@ -116,7 +106,6 @@
       "sorting": "m",
       "color": "#5b3a8c",
       "packs": [
-        "weredragon-adversaries",
         "weredragon-items",
         "weredragon-curses"
       ]

@@ -34,9 +34,41 @@ export const CURSE = {
 };
 
 export const PACKS = {
-    adversaries: `${MODULE_ID}.weredragon-adversaries`,
     items: `${MODULE_ID}.weredragon-items`,
     curses: `${MODULE_ID}.weredragon-curses`
+};
+
+/** The official Reign of the Weredragon adversaries of Hope & Fear (0.1.1 and later). */
+export const HF_ADVERSARIES = `${HF_ID}.adversaries`;
+const HF_ACTOR = id => `Compendium.${HF_ADVERSARIES}.Actor.${id}`;
+export const ADVERSARY = {
+    forlorne: HF_ACTOR('LTTHEBydkQZUUz8a'),
+    faun: HF_ACTOR('RPTVMy1nOPJPnID0'),
+    dragon: HF_ACTOR('dAG54CXoJEldQARG'),
+    weredrake: HF_ACTOR('9AA8DwkbUaCjolhN')
+};
+
+/** The official Keys to Victory items of Hope & Fear (0.1.1 and later), in its campaign frame items. */
+export const HF_ITEMS = `${HF_ID}.campaign-frame-items`;
+const HF_ITEM = id => `Compendium.${HF_ITEMS}.Item.${id}`;
+export const KEY_ITEM = {
+    longsword: HF_ITEM('4wNZ6cYETCh8GBVc'),
+    zoetrope: HF_ITEM('NL5ra3EcDfyhg1y8')
+};
+
+/**
+ * Documents this module used to ship itself and retired once Hope & Fear shipped the official ones: the
+ * adversaries compendium, and the Longsword and the Zoetrope of the items compendium. Their UUIDs redirect
+ * to the official documents, so links in older worlds keep working.
+ */
+const OLD_ACTOR = id => `Compendium.${MODULE_ID}.weredragon-adversaries.Actor.${id}`;
+const OLD_ITEM = id => `Compendium.${MODULE_ID}.weredragon-items.Item.${id}`;
+export const RETIRED_UUIDS = {
+    [OLD_ACTOR('dhwdForlorneFaun')]: ADVERSARY.faun,
+    [OLD_ACTOR('dhwdForlorneDrgn')]: ADVERSARY.dragon,
+    [OLD_ACTOR('dhwdWeredrake000')]: ADVERSARY.weredrake,
+    [OLD_ITEM('dhwdLavenderSwrd')]: KEY_ITEM.longsword,
+    [OLD_ITEM('dhwdZoetrope0000')]: KEY_ITEM.zoetrope
 };
 
 /** Localize under this module's namespace, with optional format data. */
