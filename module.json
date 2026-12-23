@@ -2,7 +2,7 @@
   "id": "dh-weredragon",
   "title": "Weredragon: Reign of the Weredragon",
   "description": "Table tools for the Reign of the Weredragon campaign frame of Daggerheart: Hope & Fear. Build Forlorne Lykona together with the Villain Builder, hold the Astromancer's Night Sky Reading with the whole table, and run the weredragon queen, her weredrakes and the curse-breaking Keys to Victory from Hope & Fear's compendiums, with their book art, the curses they cast and the curses they break. The curses come in a compendium. Uses the art of the Daggerheart: Hope & Fear module.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14.370"
@@ -16,7 +16,7 @@
   ],
   "url": "https://github.com/emberite/dh-weredragon",
   "manifest": "https://github.com/emberite/dh-weredragon/releases/latest/download/module.json",
-  "download": "https://github.com/emberite/dh-weredragon/releases/download/v0.2.0/module.zip",
+  "download": "https://github.com/emberite/dh-weredragon/releases/download/v0.3.0/module.zip",
   "bugs": "https://github.com/emberite/dh-weredragon/issues",
   "readme": "README.md",
   "license": "LICENSE",

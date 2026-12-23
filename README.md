@@ -81,9 +81,9 @@ Under **Reign of the Weredragon** in the compendium sidebar, behind the campaign
 
 Each automation can be turned off in the module settings.
 
-### Upgrading from 0.1.0
+### Upgrading from 0.2.x and earlier
 
-Version 0.1.0 had its own **Weredragon Adversaries** compendium and its own Lady Lavender's Longsword and Zoetrope. They are gone; their links (for example the Weredrake in the Breath Weapon of an imported Dragon Form, or a Key to Victory in an older reading journal) now open the official documents. Forlorne actors you imported from 0.1.0 keep working, and their Transform swaps to the official other form. Longswords and Zoetropes already on characters keep breaking curses.
+Versions before 0.3.0 had their own **Weredragon Adversaries** compendium and their own Lady Lavender's Longsword and Zoetrope. They are gone; their links (for example the Weredrake in the Breath Weapon of an imported Dragon Form, or a Key to Victory in an older reading journal) now open the official documents. Forlorne actors you imported from them keep working, and their Transform swaps to the official other form. Longswords and Zoetropes already on characters keep breaking curses.
 
 ## Development
 
