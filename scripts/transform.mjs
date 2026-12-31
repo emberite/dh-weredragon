@@ -104,18 +104,18 @@ function recentre(scene, size, before) {
 }
 
 /**
- * Pay a transform action's cost before the swap. Daggerheart 2.14 swaps the token's actor first and spends
- * the cost afterwards, on the actor that started the action: an unlinked token's old actor is gone by then
- * ("The key … does not exist in the Collection") and the Stress is never marked; a linked one would be
- * charged on the form it left. Paying first charges the form that transforms, as the feature reads.
+ * Pay a transform action's cost before the swap. Daggerheart (2.14 and 2.15) swaps the token's actor
+ * first and spends the cost afterwards, on the actor that started the action: an unlinked token's old actor is
+ * gone by then ("The key … does not exist in the Collection") and the Stress is never marked; a linked one
+ * would be charged on the form it left. Paying first charges the form that transforms, as the feature reads.
  * Only actions with a cost or limited uses are touched, and only when the swap will happen (the same
  * checks the system makes before it swaps), so nothing is paid for a transform that is refused. The
  * system skips its own payment once `resourcesSpent` is set, so a fixed system never charges twice.
  * Turns itself off from system FIXED_IN on.
  */
-const FIXED_IN = '2.14.1';
+const FIXED_IN = '2.16.0';
 export function payTransformCostFirst() {
-    // Expected to be fixed in the system from 2.14.1: from there on, leave its order alone.
+    // Expected to be fixed in the system from 2.16.0: from there on, leave its order alone.
     if (!foundry.utils.isNewerVersion(FIXED_IN, game.system.version)) return;
     const Field = game.system.api?.fields?.ActionFields?.TransformField;
     if (!Field?.execute || Field.execute._dhWeredragon) return;

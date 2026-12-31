@@ -1,0 +1,236 @@
+{
+    "DHWD": {
+        "Menu": {
+            "Legend": "Reign of the Weredragon",
+            "Villain": "Creador de la villana",
+            "NightSky": "Lectura del cielo nocturno"
+        },
+        "Summon": "Mostrar a todos",
+        "Summoned": "Abierto para toda la mesa.",
+        "Notify": {
+            "NoHopeAndFear": "Reign of the Weredragon usa las ilustraciones del módulo Daggerheart: Hope & Fear (daggerheart-hope-and-fear). Actívalo para verlas.",
+            "NoAdversaries": "Reign of the Weredragon usa a Forlorne Lykona, el weredrake, Lady Lavender's Longsword y el Zoetrope of the Bright Bacchanal de Daggerheart: Hope & Fear 0.1.1 o posterior. Tu versión de Hope & Fear aún no los tiene: actualízala."
+        },
+        "Settings": {
+            "CurseConditions": {
+                "Name": "Estados de maldición",
+                "Hint": "Añade la Maldición del weredrake y la Maldición de petrificación a los estados de los tokens. El arma de aliento y la mirada pétrea de Forlorne los aplican."
+            },
+            "CurseVisuals": {
+                "Name": "Mostrar las maldiciones en los tokens",
+                "Hint": "Una criatura con la Maldición del weredrake adopta la forma de un weredrake, y una con la Maldición de petrificación se vuelve del color de la piedra. Al eliminar la maldición, el token se restaura."
+            },
+            "Transform": {
+                "Name": "Transformación de Forlorne: cambiar de tamaño en el sitio y anunciarla",
+                "Hint": "Cuando el token de Forlorne cambia entre su forma de fauna y su forma de dragón, crece o encoge desde su centro y el cambio se anuncia en el chat."
+            },
+            "RollsToChat": {
+                "Name": "Publicar en el chat las tiradas de las aplicaciones",
+                "Hint": "Publica como mensajes de chat los dados de la Lectura del cielo nocturno y las tiradas del Creador de la villana. Desactivado: solo se muestran con Dice So Nice."
+            }
+        },
+        "Errors": {
+            "NoGM": "Hace falta un DJ conectado para esto.",
+            "Timeout": "El DJ no respondió a tiempo. Inténtalo de nuevo."
+        },
+        "Refuse": {
+            "GMOnly": "Solo el DJ puede hacer eso.",
+            "BadValue": "Eso no funciona aquí.",
+            "Sky": {
+                "AlreadyRevealed": "Las estrellas ya han hablado. El DJ puede ocultar la lectura para cambiarla.",
+                "AllRolled": "Ya se han tirado las cinco estrellas.",
+                "NotAllAssigned": "Coloca primero un dado en cada revelación.",
+                "NotRevealed": "La lectura aún no se ha revelado.",
+                "NoAllyHope": "La Esperanza del aliado se ha agotado en esta escena."
+            },
+            "Villain": {
+                "AlreadyStarted": "El Creador de la villana ya está en marcha.",
+                "NotPlaying": "El Creador de la villana no está en marcha.",
+                "PromptOpen": "Termina primero la pregunta abierta.",
+                "NotYourTurn": "No es tu turno.",
+                "Used": "Esa pregunta ya se ha usado.",
+                "NoPrompt": "No hay ninguna pregunta abierta.",
+                "NotYours": "Solo puede hacerlo quien responde a esta pregunta (o el DJ).",
+                "EmptyAnswer": "Escribe algo primero.",
+                "NothingLeft": "No quedan preguntas."
+            }
+        },
+        "Curse": {
+            "weredrakeCurse": {
+                "Name": "Maldición del weredrake",
+                "Short": "Suelta su equipo y su botín y se transforma en un adversario weredrake bajo el control del DJ. Al eliminarse, no recuerda nada de su tiempo como weredrake. Solo la magia puede eliminarla."
+            },
+            "petrifiedCurse": {
+                "Name": "Maldición de petrificación",
+                "Short": "Se convierte en piedra con todo lo que viste y lleva: Apresado y Vulnerable, no puede actuar, +10 a los umbrales de daño. Solo la magia puede eliminarla."
+            },
+            "NoTargets": "Selecciona primero como objetivo a las criaturas malditas.",
+            "NoneCursed": "Ninguno de tus objetivos está maldito.",
+            "Broken": "{item} rompe la maldición de {names}."
+        },
+        "Breaker": {
+            "Longsword": "Romper maldición",
+            "Zoetrope": "Encender el Zoetrope"
+        },
+        "Transform": {
+            "Missing": "La otra forma de Forlorne no está en el compendio de adversarios de Hope & Fear (Hope & Fear 0.1.1 o posterior).",
+            "NotForlorne": "Solo Forlorne Lykona puede transformarse así.",
+            "SelectToken": "Selecciona primero el token de Forlorne.",
+            "NoToken": "Forlorne necesita un token en la escena para transformarse.",
+            "To": {
+                "faun": "La forma del dragón se pliega sobre sí misma. <strong>Forlorne</strong> vuelve a alzarse en su forma de fauna.",
+                "dragon": "Las escamas le brotan de la piel. ¡<strong>Forlorne</strong> adopta la forma robada del dragón Sazanthe!"
+            }
+        },
+        "Sky": {
+            "Title": "Lectura del cielo nocturno",
+            "Place": "Heaven's Eye",
+            "Astromancer": "The Astromancer",
+            "RulesLink": "Las revelaciones de The Astromancer",
+            "Step": {
+                "roll": "Tirar las estrellas",
+                "read": "Leer el cielo",
+                "revealed": "Revelaciones"
+            },
+            "Stars": "Las estrellas",
+            "RolledBy": "Tirada de {name}",
+            "Reroll": "Volver a tirar este dado",
+            "RollOne": "Tirar una estrella",
+            "RollAll": "Tirar {n} estrellas",
+            "RollHint": "Tiren cinco d6 entre todos. Cada jugador puede tirar una estrella.",
+            "PlaceHint": "Haz clic en una casilla iluminada para colocar un dado con ese número en su columna, o arrastra un dado a una columna. Haz clic de nuevo en un dado colocado para sacarlo.",
+            "WaitHint": "El DJ está leyendo las estrellas…",
+            "RollFlavor": "Lectura del cielo nocturno: una estrella para The Astromancer",
+            "NoDieForRow": "Ningún dado muestra un {value}.",
+            "Roll": "Tirada",
+            "Crowded": "{cols} envían al grupo a {place}. Reparte los lugares a los que deben ir.",
+            "AutoAssign": "Colocar el resto",
+            "EditTable": "Editar la tabla",
+            "ResetTable": "Volver a la tabla del libro",
+            "ClearDice": "Quitar los dados",
+            "ClearDiceConfirm": "¿Quitar todos los dados del cielo y dejar que los jugadores tiren de nuevo?",
+            "Reveal": "Revelar la lectura",
+            "Conceal": "Ocultar la lectura",
+            "Reset": "Nueva lectura",
+            "ResetConfirm": "¿Empezar una nueva lectura? Se borran los dados, sus posiciones, la Esperanza del aliado y la lista de comprobación. Se conservan los cambios en la tabla, el diario y los secretos susurrados.",
+            "Tab": {
+                "Revelations": "Revelaciones",
+                "Table": "El cielo"
+            },
+            "Ordinal": {
+                "1": "Primera revelación",
+                "2": "Segunda revelación",
+                "3": "Tercera revelación",
+                "4": "Cuarta revelación",
+                "5": "Quinta revelación"
+            },
+            "Col": {
+                "secret": "Lugar del secreto",
+                "ally": "Aliado poderoso",
+                "key1": "Clave de la victoria 1",
+                "key2": "Clave de la victoria 2",
+                "showdown": "Lugar del enfrentamiento"
+            },
+            "Rule": {
+                "secret": "Aquí el grupo puede descubrir un secreto que podría ayudarle a derrotar a Forlorne. Cada jugador escribe un secreto que Forlorne oculta; entre sesiones, el DJ elige uno como inspiración para el secreto que descubrirá el grupo.",
+                "ally": "Este aliado tiene una reserva de <strong>3 de Esperanza</strong> al comienzo de cualquier escena que incluya a Forlorne como adversaria. Un PJ a alcance Lejos del aliado puede gastar una Esperanza de esta reserva como si fuera suya. Si el aliado cae inconsciente o muere, la reserva no puede usarse.",
+                "key1": "Un objeto con un beneficio defensivo contra Forlorne. Cuando aparece Forlorne, un PJ que tenga al menos uno de estos objetos <strong>gana 1d4 de Esperanza</strong>.",
+                "key2": "Un arma que puede dañar a Forlorne. Un PJ que la empuñe obtiene un <strong>bonificador de +1 a su Competencia</strong> en los ataques contra Forlorne.",
+                "showdown": "Donde es más probable que el grupo se enfrente a Forlorne en la batalla final. Si llega con el secreto, el aliado y ambas claves, Forlorne aparece sola y sus rasgos <strong>Feed on Fear</strong> y <strong>Terrifying</strong> no están disponibles mientras esté allí."
+            },
+            "AllyHope": "Esperanza del aliado",
+            "SpendHope": "Gastar una Esperanza de la reserva del aliado",
+            "RefillHope": "Nueva escena con Forlorne: rellenar hasta 3",
+            "PreparedTitle": "Llegar con preparación",
+            "Prepared": {
+                "secret": "Se conoce el secreto",
+                "ally": "El aliado está de su lado",
+                "key1": "Tienen la clave de la victoria 1",
+                "key2": "Tienen la clave de la victoria 2"
+            },
+            "AllPrepared": "Forlorne aparece sola. Feed on Fear y Terrifying no están disponibles aquí.",
+            "WhisperTitle": "Susurrar un secreto",
+            "WhisperPlaceholder": "Un secreto que Forlorne oculta, sobre su historia o su reinado…",
+            "Whisper": "Susurrárselo al DJ",
+            "Whispered": "Tu secreto ha llegado al DJ.",
+            "SecretsTitle": "Secretos susurrados ({n})",
+            "NoSecrets": "Ningún jugador ha susurrado aún un secreto.",
+            "ForgetSecret": "Quitar este secreto",
+            "NoJournal": "La lectura aún no se ha puesto por escrito.",
+            "ChatTitle": "The Astromancer ha leído las estrellas",
+            "Journal": {
+                "Name": "La lectura de The Astromancer",
+                "Open": "Abrir la lectura",
+                "Art": "Heaven's Eye",
+                "Intro": "Desde lo alto de Heaven's Eye, The Astromancer contempla el cielo nocturno y señala al grupo cinco constelaciones.",
+                "Rules": "Las revelaciones de The Astromancer (Hope & Fear)",
+                "Secrets": "Secretos susurrados (DJ)",
+                "SecretsIntro": "Secretos que Forlorne oculta, tal como los imaginan los jugadores. Elige uno como inspiración para el secreto que descubrirá el grupo."
+            }
+        },
+        "Villain": {
+            "Title": "Creador de la villana",
+            "Kicker": "La reina weredragon",
+            "Queen": "Forlorne Lykona",
+            "RulesLink": "Crear a Forlorne en equipo",
+            "SessionZero": "Sesión cero",
+            "SetupTitle": "Creen juntos a Forlorne",
+            "SetupIntro": "Antes de crear los personajes, la mesa da forma a la reina weredragon. Por turnos, cada jugador abre una pregunta, la lee en voz alta y la responde. Los demás pueden hacer preguntas de seguimiento, y un jugador puede pasarle la pregunta a otro o descartarla.",
+            "Method": "Cómo se eligen las preguntas",
+            "Mode": {
+                "slips": "Papelitos doblados",
+                "slipsHint": "Recortados, doblados y esparcidos por la mesa. Cada jugador elige uno.",
+                "roll": "Tabla de tiradas",
+                "rollHint": "Tira un d4 (decenas) y un d10 (unidades). Las preguntas ya usadas se vuelven a tirar."
+            },
+            "TotalSlips": "Papelitos en la mesa",
+            "TotalRoll": "Preguntas por responder",
+            "Seating": "Alrededor de la mesa",
+            "SeatingHint": "Empezando por quien está a la izquierda del DJ. Desmarca a quien no juegue.",
+            "Start": "Empezar",
+            "WaitSetup": "El DJ está preparando la mesa…",
+            "Progress": "{n} respondidas",
+            "SkipTurn": "Saltar turno",
+            "Reseat": "Sentar a los jugadores conectados",
+            "YourTurn": "Tu turno: elige un papelito de la mesa",
+            "YourTurnRoll": "Tu turno: tira para obtener una pregunta",
+            "TheirTurn": "{name} elige la siguiente pregunta",
+            "Answering": "Responde {name}",
+            "Roll": "Tirar d4 + d10",
+            "RollHint": "{n} de 40 preguntas usadas.",
+            "Rolled": "Creador de la villana: pregunta {n}",
+            "RolledUsed": "Creador de la villana: la {n} ya se había usado, se tira de nuevo",
+            "Rerolled": "Ya usadas: {rolls}",
+            "AnswerPlaceholder": "Lee la pregunta en voz alta y luego respóndela…",
+            "Answer": "Responder",
+            "Pass": "Pasar a",
+            "Discard": "Descartar",
+            "Thinking": "{name} está respondiendo…",
+            "FollowUps": "Preguntas de seguimiento",
+            "FollowUpPlaceholder": "Haz una pregunta de seguimiento…",
+            "FollowAnswerPlaceholder": "Respuesta (opcional)…",
+            "Ask": "Preguntar",
+            "Finish": "Terminar",
+            "Resume": "Volver a la mesa",
+            "Reset": "Empezar de nuevo",
+            "ResetConfirm": "¿Borrar todas las respuestas y empezar de nuevo el Creador de la villana? Si ya escribiste un diario, se conserva.",
+            "DoneKicker": "Según lo cuenta la mesa",
+            "DoneTitle": "La reina weredragon",
+            "DoneIntro": "La mesa respondió {n} preguntas. Ahora, a crear los personajes.",
+            "WriteJournal": "Escribir en un diario",
+            "JournalWritten": "Escrito en el diario «{name}».",
+            "Known": "Lo que sabe Whelvia",
+            "Discarded": "Descartada",
+            "EditAnswer": "Editar la respuesta",
+            "Save": "Guardar",
+            "NothingYet": "Aún no se ha respondido ninguna pregunta.",
+            "NoSeats": "Sienta al menos a un jugador.",
+            "Journal": {
+                "Name": "Forlorne Lykona, según lo cuenta la mesa",
+                "Art": "Forlorne Lykona",
+                "Dossier": "La reina weredragon",
+                "Intro": "Creada en equipo en la sesión cero con el Creador de la villana."
+            }
+        }
+    }
+}

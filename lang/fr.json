@@ -1,0 +1,236 @@
+{
+    "DHWD": {
+        "Menu": {
+            "Legend": "Reign of the Weredragon",
+            "Villain": "Création de la méchante",
+            "NightSky": "Lecture du ciel nocturne"
+        },
+        "Summon": "Montrer à tout le monde",
+        "Summoned": "Ouvert pour toute la table.",
+        "Notify": {
+            "NoHopeAndFear": "Reign of the Weredragon utilise les illustrations du module Daggerheart: Hope & Fear (daggerheart-hope-and-fear). Activez-le pour les voir.",
+            "NoAdversaries": "Reign of the Weredragon utilise Forlorne Lykona, le weredrake, Lady Lavender's Longsword et le Zoetrope of the Bright Bacchanal de Daggerheart: Hope & Fear 0.1.1 ou ultérieur. Votre version de Hope & Fear ne les contient pas encore : mettez-la à jour."
+        },
+        "Settings": {
+            "CurseConditions": {
+                "Name": "États de malédiction",
+                "Hint": "Ajoute la Malédiction du weredrake et la Malédiction de pétrification aux états des jetons. Le Souffle et le Regard pétrifiant de Forlorne les appliquent."
+            },
+            "CurseVisuals": {
+                "Name": "Afficher les malédictions sur les jetons",
+                "Hint": "Une créature sous la Malédiction du weredrake prend la forme d’un weredrake, et une créature sous la Malédiction de pétrification prend la couleur de la pierre. Effacer la malédiction rétablit le jeton."
+            },
+            "Transform": {
+                "Name": "Transformation de Forlorne : redimensionner sur place et annoncer",
+                "Hint": "Quand le jeton de Forlorne passe de sa forme de faune à sa forme de dragon ou inversement, il grandit ou rétrécit autour de son centre et le changement est annoncé dans le chat."
+            },
+            "RollsToChat": {
+                "Name": "Publier les jets de l’application dans le chat",
+                "Hint": "Publie les dés de la Lecture du ciel nocturne et les jets de la Création de la méchante comme messages de chat. Désactivé : ils ne sont affichés qu’avec Dice So Nice."
+            }
+        },
+        "Errors": {
+            "NoGM": "Un MJ doit être connecté pour cela.",
+            "Timeout": "Le MJ n’a pas répondu à temps. Réessayez."
+        },
+        "Refuse": {
+            "GMOnly": "Seul le MJ peut faire cela.",
+            "BadValue": "Cela ne fonctionne pas ici.",
+            "Sky": {
+                "AlreadyRevealed": "Les étoiles ont déjà parlé. Le MJ peut masquer la lecture pour la modifier.",
+                "AllRolled": "Les cinq étoiles ont été lancées.",
+                "NotAllAssigned": "Placez d’abord un dé dans chaque révélation.",
+                "NotRevealed": "La lecture n’a pas encore été révélée.",
+                "NoAllyHope": "L’Espoir de l’allié est épuisé pour cette scène."
+            },
+            "Villain": {
+                "AlreadyStarted": "La Création de la méchante est déjà en cours.",
+                "NotPlaying": "La Création de la méchante n’est pas en cours.",
+                "PromptOpen": "Terminez d’abord la question ouverte.",
+                "NotYourTurn": "Ce n’est pas votre tour.",
+                "Used": "Cette question a déjà été utilisée.",
+                "NoPrompt": "Aucune question n’est ouverte.",
+                "NotYours": "Seul le joueur qui répond à cette question (ou le MJ) peut faire cela.",
+                "EmptyAnswer": "Écrivez d’abord quelque chose.",
+                "NothingLeft": "Il ne reste plus de questions."
+            }
+        },
+        "Curse": {
+            "weredrakeCurse": {
+                "Name": "Malédiction du weredrake",
+                "Short": "Lâche son équipement et son butin et se transforme en adversaire Weredrake contrôlé par le MJ. Une fois la malédiction effacée, ne garde aucun souvenir de son temps sous cette forme. Seule la magie peut l’effacer."
+            },
+            "petrifiedCurse": {
+                "Name": "Malédiction de pétrification",
+                "Short": "Changé en pierre avec tout ce qu’il porte et transporte : Bloqué et Vulnérable, ne peut pas agir, +10 aux seuils de dégâts. Seule la magie peut l’effacer."
+            },
+            "NoTargets": "Ciblez d’abord les créatures maudites.",
+            "NoneCursed": "Aucune de vos cibles n’est maudite.",
+            "Broken": "{item} brise la malédiction. Créatures libérées : {names}."
+        },
+        "Breaker": {
+            "Longsword": "Briser la malédiction",
+            "Zoetrope": "Allumer le zootrope"
+        },
+        "Transform": {
+            "Missing": "L’autre forme de Forlorne n’est pas dans le compendium d’adversaires de Hope & Fear (Hope & Fear 0.1.1 ou ultérieur).",
+            "NotForlorne": "Seule Forlorne Lykona peut se transformer ainsi.",
+            "SelectToken": "Sélectionnez d’abord le jeton de Forlorne.",
+            "NoToken": "Forlorne a besoin d’un jeton sur la scène pour se transformer.",
+            "To": {
+                "faun": "La forme du dragon se replie sur elle-même. <strong>Forlorne</strong> se dresse de nouveau sous sa forme de faune.",
+                "dragon": "Des écailles percent sa peau. <strong>Forlorne</strong> prend la forme volée du dragon Sazanthe !"
+            }
+        },
+        "Sky": {
+            "Title": "Lecture du ciel nocturne",
+            "Place": "Heaven's Eye",
+            "Astromancer": "L’Astromancien",
+            "RulesLink": "Les révélations de l’Astromancien",
+            "Step": {
+                "roll": "Lancer les étoiles",
+                "read": "Lire le ciel",
+                "revealed": "Révélations"
+            },
+            "Stars": "Les étoiles",
+            "RolledBy": "Lancé par {name}",
+            "Reroll": "Relancer ce dé",
+            "RollOne": "Lancer une étoile",
+            "RollAll": "Lancer {n} étoiles",
+            "RollHint": "Ensemble, lancez cinq d6. Chaque joueur peut lancer une étoile.",
+            "PlaceHint": "Cliquez sur une case éclairée pour placer un dé de cette valeur dans sa colonne, ou glissez un dé sur une colonne. Cliquez de nouveau sur un dé placé pour le retirer.",
+            "WaitHint": "Le MJ lit les étoiles…",
+            "RollFlavor": "Lecture du ciel nocturne : une étoile pour l’Astromancien",
+            "NoDieForRow": "Aucun dé n’affiche {value}.",
+            "Roll": "Lancer",
+            "Crowded": "{cols} envoient tous deux le groupe au même endroit : {place}. Répartissez les lieux où il doit se rendre.",
+            "AutoAssign": "Placer le reste",
+            "EditTable": "Modifier la table",
+            "ResetTable": "Revenir à la table du livre",
+            "ClearDice": "Retirer les dés",
+            "ClearDiceConfirm": "Retirer tous les dés du ciel et laisser les joueurs les relancer ?",
+            "Reveal": "Révéler la lecture",
+            "Conceal": "Masquer la lecture",
+            "Reset": "Nouvelle lecture",
+            "ResetConfirm": "Commencer une nouvelle lecture ? Les dés, leur placement, l’Espoir de l’allié et la liste de préparation sont effacés. Les modifications de la table, le journal et les secrets chuchotés sont conservés.",
+            "Tab": {
+                "Revelations": "Révélations",
+                "Table": "Le ciel"
+            },
+            "Ordinal": {
+                "1": "Première révélation",
+                "2": "Deuxième révélation",
+                "3": "Troisième révélation",
+                "4": "Quatrième révélation",
+                "5": "Cinquième révélation"
+            },
+            "Col": {
+                "secret": "Lieu du secret",
+                "ally": "Allié puissant",
+                "key1": "Clé de la victoire 1",
+                "key2": "Clé de la victoire 2",
+                "showdown": "Lieu de l’affrontement"
+            },
+            "Rule": {
+                "secret": "Ici, le groupe peut apprendre un secret qui pourrait l’aider à vaincre Forlorne. Chaque joueur note un secret que cache Forlorne ; entre les sessions, le MJ en choisit un pour inspirer le secret que le groupe découvrira.",
+                "ally": "Cet allié dispose d’une réserve de <strong>3 Espoirs</strong> au début de toute scène où Forlorne est présente comme adversaire. Un PJ à Longue portée de l’allié peut dépenser un Espoir de cette réserve comme si c’était le sien. Si l’allié perd connaissance ou meurt, la réserve ne peut plus être utilisée.",
+                "key1": "Un objet qui offre un avantage défensif contre Forlorne. Quand Forlorne apparaît, un PJ qui détient au moins un de ces objets <strong>gagne 1d4 Espoirs</strong>.",
+                "key2": "Une arme capable de blesser Forlorne. Un PJ qui la manie gagne un <strong>bonus de +1 à sa Compétence</strong> pour ses attaques contre Forlorne.",
+                "showdown": "L’endroit où le groupe a le plus de chances d’affronter Forlorne lors du combat final. S’il arrive avec le secret, l’allié et les deux clés, Forlorne apparaît seule, et ses aptitudes <strong>Se nourrir de la peur</strong> et <strong>Terrifiant</strong> ne sont pas disponibles tant qu’elle s’y trouve."
+            },
+            "AllyHope": "L’Espoir de l’allié",
+            "SpendHope": "Dépenser un Espoir de la réserve de l’allié",
+            "RefillHope": "Nouvelle scène avec Forlorne : remettre à 3",
+            "PreparedTitle": "Arriver préparés",
+            "Prepared": {
+                "secret": "Le secret est connu",
+                "ally": "L’allié est à leurs côtés",
+                "key1": "Clé de la victoire 1 en main",
+                "key2": "Clé de la victoire 2 en main"
+            },
+            "AllPrepared": "Forlorne apparaît seule. Se nourrir de la peur et Terrifiant ne sont pas disponibles ici.",
+            "WhisperTitle": "Chuchoter un secret",
+            "WhisperPlaceholder": "Un secret que cache Forlorne, sur son passé ou son règne…",
+            "Whisper": "Le chuchoter au MJ",
+            "Whispered": "Votre secret est parvenu au MJ.",
+            "SecretsTitle": "Secrets chuchotés ({n})",
+            "NoSecrets": "Aucun joueur n’a encore chuchoté de secret.",
+            "ForgetSecret": "Supprimer ce secret",
+            "NoJournal": "La lecture n’a pas encore été mise par écrit.",
+            "ChatTitle": "L’Astromancien a lu les étoiles",
+            "Journal": {
+                "Name": "La lecture de l’Astromancien",
+                "Open": "Ouvrir la lecture",
+                "Art": "Heaven's Eye",
+                "Intro": "Du sommet de Heaven's Eye, l’Astromancien contemple le ciel nocturne et attire l’attention du groupe sur cinq constellations.",
+                "Rules": "Les révélations de l’Astromancien (Hope & Fear)",
+                "Secrets": "Secrets chuchotés (MJ)",
+                "SecretsIntro": "Les secrets que cache Forlorne, tels que les joueurs les imaginent. Choisissez-en un pour inspirer le secret que le groupe découvrira."
+            }
+        },
+        "Villain": {
+            "Title": "Création de la méchante",
+            "Kicker": "La reine Weredragon",
+            "Queen": "Forlorne Lykona",
+            "RulesLink": "Créer Forlorne ensemble",
+            "SessionZero": "Session zéro",
+            "SetupTitle": "Créez Forlorne ensemble",
+            "SetupIntro": "Avant la création des personnages, la table crée la reine Weredragon. Faites un tour de table : chaque joueur ouvre une question, la lit à voix haute et y répond. Les autres peuvent poser des questions complémentaires, et un joueur peut passer une question à quelqu’un d’autre ou l’écarter.",
+            "Method": "Comment les questions sont choisies",
+            "Mode": {
+                "slips": "Papiers pliés",
+                "slipsHint": "Découpés, pliés et éparpillés sur la table. Chaque joueur en choisit un.",
+                "roll": "Table aléatoire",
+                "rollHint": "Lancez un d4 (dizaines) et un d10 (unités). Les questions déjà utilisées sont relancées."
+            },
+            "TotalSlips": "Papiers sur la table",
+            "TotalRoll": "Questions à traiter",
+            "Seating": "Autour de la table",
+            "SeatingHint": "En commençant par le joueur à gauche du MJ. Décochez ceux qui ne jouent pas.",
+            "Start": "Commencer",
+            "WaitSetup": "Le MJ prépare la table…",
+            "Progress": "Réponses : {n}",
+            "SkipTurn": "Passer le tour",
+            "Reseat": "Installer les joueurs connectés",
+            "YourTurn": "À vous : choisissez un papier sur la table",
+            "YourTurnRoll": "À vous : lancez les dés pour une question",
+            "TheirTurn": "{name} choisit la prochaine question",
+            "Answering": "{name} répond",
+            "Roll": "Lancer d4 + d10",
+            "RollHint": "{n} questions utilisées sur 40.",
+            "Rolled": "Création de la méchante : question {n}",
+            "RolledUsed": "Création de la méchante : {n} a déjà servi, nouveau jet",
+            "Rerolled": "Déjà utilisées : {rolls}",
+            "AnswerPlaceholder": "Lisez la question à voix haute, puis répondez…",
+            "Answer": "Répondre",
+            "Pass": "Passer à",
+            "Discard": "Écarter",
+            "Thinking": "{name} répond…",
+            "FollowUps": "Questions complémentaires",
+            "FollowUpPlaceholder": "Posez une question complémentaire…",
+            "FollowAnswerPlaceholder": "Réponse (facultative)…",
+            "Ask": "Demander",
+            "Finish": "Terminer",
+            "Resume": "Retour à la table",
+            "Reset": "Recommencer",
+            "ResetConfirm": "Effacer toutes les réponses et recommencer la Création de la méchante ? Un journal déjà écrit est conservé.",
+            "DoneKicker": "Telle que la table la raconte",
+            "DoneTitle": "La reine Weredragon",
+            "DoneIntro": "Questions auxquelles la table a répondu : {n}. Place à la création des personnages.",
+            "WriteJournal": "Écrire dans un journal",
+            "JournalWritten": "Écrit dans le journal « {name} ».",
+            "Known": "Ce que Whelvia sait",
+            "Discarded": "Écartées",
+            "EditAnswer": "Modifier la réponse",
+            "Save": "Enregistrer",
+            "NothingYet": "Aucune réponse pour l’instant.",
+            "NoSeats": "Installez au moins un joueur.",
+            "Journal": {
+                "Name": "Forlorne Lykona, telle que la table la raconte",
+                "Art": "Forlorne Lykona",
+                "Dossier": "La reine Weredragon",
+                "Intro": "Créée ensemble en session zéro avec la Création de la méchante."
+            }
+        }
+    }
+}

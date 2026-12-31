@@ -1,0 +1,236 @@
+{
+    "DHWD": {
+        "Menu": {
+            "Legend": "Reign of the Weredragon",
+            "Villain": "Schurkin erschaffen",
+            "NightSky": "Deutung des Nachthimmels"
+        },
+        "Summon": "Allen zeigen",
+        "Summoned": "Für alle am Tisch geöffnet.",
+        "Notify": {
+            "NoHopeAndFear": "Reign of the Weredragon verwendet die Bilder des Moduls „Daggerheart: Hope & Fear“ (daggerheart-hope-and-fear). Aktiviere es, um sie zu sehen.",
+            "NoAdversaries": "Reign of the Weredragon verwendet Forlorne Lykona, den Werdrachling, Lady Lavenders Langschwert und das Zoetrop des Strahlenden Bacchanals aus Daggerheart: Hope & Fear ab Version 0.1.1. Diese Version von Hope & Fear enthält sie noch nicht: Aktualisiere sie."
+        },
+        "Settings": {
+            "CurseConditions": {
+                "Name": "Fluchzustände",
+                "Hint": "Fügt den Fluch des Werdrachlings und den Fluch der Versteinerung zu den Token-Zuständen hinzu. Forlornes Odemwaffe und ihr Versteinernder Blick lösen sie aus."
+            },
+            "CurseVisuals": {
+                "Name": "Flüche auf Token anzeigen",
+                "Hint": "Eine Kreatur unter dem Fluch des Werdrachlings nimmt dessen Gestalt an, eine unter dem Fluch der Versteinerung färbt sich wie Stein. Wird der Fluch gelöscht, sieht das Token wieder aus wie vorher."
+            },
+            "Transform": {
+                "Name": "Forlornes Verwandlung: Größe an Ort und Stelle ändern und ankündigen",
+                "Hint": "Wenn Forlornes Token zwischen Faungestalt und Drachengestalt wechselt, wächst oder schrumpft es um seine Mitte, und der Wechsel wird im Chat angekündigt."
+            },
+            "RollsToChat": {
+                "Name": "Würfe der Apps im Chat zeigen",
+                "Hint": "Sendet die Würfel der Deutung des Nachthimmels und von „Schurkin erschaffen“ als Chatnachrichten. Aus: Sie werden nur mit Dice So Nice gezeigt."
+            }
+        },
+        "Errors": {
+            "NoGM": "Dafür muss eine SL verbunden sein.",
+            "Timeout": "Die SL hat nicht rechtzeitig geantwortet. Versuche es erneut."
+        },
+        "Refuse": {
+            "GMOnly": "Das kann nur die SL.",
+            "BadValue": "Das geht hier nicht.",
+            "Sky": {
+                "AlreadyRevealed": "Die Sterne haben bereits gesprochen. Die SL kann die Deutung verbergen, um sie zu ändern.",
+                "AllRolled": "Alle fünf Sterne sind gewürfelt.",
+                "NotAllAssigned": "Ordne zuerst jeder Offenbarung einen Würfel zu.",
+                "NotRevealed": "Die Deutung wurde noch nicht enthüllt.",
+                "NoAllyHope": "Die Hoffnung der verbündeten Person ist für diese Szene aufgebraucht."
+            },
+            "Villain": {
+                "AlreadyStarted": "„Schurkin erschaffen“ läuft bereits.",
+                "NotPlaying": "„Schurkin erschaffen“ läuft gerade nicht.",
+                "PromptOpen": "Beende zuerst die offene Frage.",
+                "NotYourTurn": "Du bist nicht an der Reihe.",
+                "Used": "Diese Frage wurde bereits verwendet.",
+                "NoPrompt": "Es ist keine Frage offen.",
+                "NotYours": "Das kann nur, wer diese Frage beantwortet (oder die SL).",
+                "EmptyAnswer": "Schreibe zuerst etwas.",
+                "NothingLeft": "Es sind keine Fragen mehr übrig."
+            }
+        },
+        "Curse": {
+            "weredrakeCurse": {
+                "Name": "Fluch des Werdrachlings",
+                "Short": "Lässt Ausrüstung und Beute fallen und verwandelt sich unter Kontrolle der SL in einen gegnerischen Werdrachling. Nach dem Ende des Fluchs bleibt keine Erinnerung an diese Zeit. Nur Magie kann ihn löschen."
+            },
+            "petrifiedCurse": {
+                "Name": "Fluch der Versteinerung",
+                "Short": "Samt allem, was getragen wird, zu Stein erstarrt: Festgesetzt und Verwundbar, kann nicht handeln, +10 auf Schadensschwellen. Nur Magie kann ihn löschen."
+            },
+            "NoTargets": "Visiere zuerst die verfluchten Kreaturen an.",
+            "NoneCursed": "Keines deiner Ziele ist verflucht.",
+            "Broken": "{item} bricht den Fluch: {names}."
+        },
+        "Breaker": {
+            "Longsword": "Fluchbrecher",
+            "Zoetrope": "Das Zoetrop entzünden"
+        },
+        "Transform": {
+            "Missing": "Forlornes andere Gestalt ist nicht im Gegner*innen-Kompendium von Hope & Fear enthalten (ab Hope & Fear 0.1.1).",
+            "NotForlorne": "Nur Forlorne Lykona kann sich so verwandeln.",
+            "SelectToken": "Wähle zuerst Forlornes Token aus.",
+            "NoToken": "Forlorne braucht ein Token in der Szene, um sich zu verwandeln.",
+            "To": {
+                "faun": "Die Drachengestalt faltet sich in sich zusammen. <strong>Forlorne</strong> steht wieder in ihrer Faungestalt da.",
+                "dragon": "Schuppen brechen durch ihre Haut. <strong>Forlorne</strong> nimmt die gestohlene Gestalt des Drachen Sazanthe an!"
+            }
+        },
+        "Sky": {
+            "Title": "Deutung des Nachthimmels",
+            "Place": "Himmelsauge",
+            "Astromancer": "Die Astromantie",
+            "RulesLink": "Die Offenbarungen der Astromantie",
+            "Step": {
+                "roll": "Die Sterne würfeln",
+                "read": "Den Himmel deuten",
+                "revealed": "Offenbarungen"
+            },
+            "Stars": "Die Sterne",
+            "RolledBy": "Gewürfelt von {name}",
+            "Reroll": "Diesen Würfel neu würfeln",
+            "RollOne": "Einen Stern würfeln",
+            "RollAll": "{n} Sterne würfeln",
+            "RollHint": "Würfelt gemeinsam fünf W6. Alle Spielenden können einen Stern würfeln.",
+            "PlaceHint": "Klicke auf ein leuchtendes Feld, um einen Würfel mit dieser Zahl in die Spalte zu legen, oder ziehe einen Würfel auf eine Spalte. Klicke einen gelegten Würfel erneut an, um ihn herauszunehmen.",
+            "WaitHint": "Die SL deutet die Sterne …",
+            "RollFlavor": "Deutung des Nachthimmels: ein Stern für die Astromantie",
+            "NoDieForRow": "Kein Würfel zeigt eine {value}.",
+            "Roll": "Wurf",
+            "Crowded": "{cols} führen die Gruppe beide hierhin: {place}. Verteile die Orte, die sie aufsuchen muss.",
+            "AutoAssign": "Rest zuordnen",
+            "EditTable": "Tabelle bearbeiten",
+            "ResetTable": "Zurück zur Tabelle aus dem Buch",
+            "ClearDice": "Würfel entfernen",
+            "ClearDiceConfirm": "Alle Würfel vom Himmel nehmen und die Spielenden neu würfeln lassen?",
+            "Reveal": "Deutung enthüllen",
+            "Conceal": "Deutung verbergen",
+            "Reset": "Neue Deutung",
+            "ResetConfirm": "Eine neue Deutung beginnen? Würfel, Zuordnungen, die Hoffnung der verbündeten Person und die Checkliste werden gelöscht. Änderungen an der Tabelle, das Journal und die geflüsterten Geheimnisse bleiben erhalten.",
+            "Tab": {
+                "Revelations": "Offenbarungen",
+                "Table": "Der Himmel"
+            },
+            "Ordinal": {
+                "1": "Erste Offenbarung",
+                "2": "Zweite Offenbarung",
+                "3": "Dritte Offenbarung",
+                "4": "Vierte Offenbarung",
+                "5": "Fünfte Offenbarung"
+            },
+            "Col": {
+                "secret": "Ort des Geheimnisses",
+                "ally": "Mächtige Verbündete",
+                "key1": "Schlüssel zum Sieg 1",
+                "key2": "Schlüssel zum Sieg 2",
+                "showdown": "Ort des Showdowns"
+            },
+            "Rule": {
+                "secret": "Hier kann die Gruppe ein Geheimnis erfahren, das helfen könnte, Forlorne zu besiegen. Alle Spielenden schreiben ein Geheimnis auf, das Forlorne verbirgt; zwischen den Spielsitzungen wählt die SL eines als Inspiration für das Geheimnis, das die Gruppe aufdecken wird.",
+                "ally": "Diese verbündete Person hat zu Beginn jeder Szene, in der Forlorne als Gegnerin auftritt, einen Vorrat von <strong>3 Hoffnung</strong>. Ein SC in weiter Distanz zu ihr kann daraus 1 Hoffnung einsetzen, als wäre es die eigene. Wird die verbündete Person bewusstlos oder stirbt sie, kann der Vorrat nicht genutzt werden.",
+                "key1": "Ein Gegenstand mit einem defensiven Vorteil gegen Forlorne. Wenn Forlorne erscheint, <strong>erhält ein SC, der mindestens einen dieser Gegenstände hält, 1W4 Hoffnung</strong>.",
+                "key2": "Eine Waffe, die Forlorne verletzen kann. Ein SC, der sie führt, erhält bei Angriffen gegen Forlorne einen <strong>Bonus von +1 auf Übung</strong>.",
+                "showdown": "Wo die Gruppe Forlorne am wahrscheinlichsten in der letzten Schlacht begegnet. Trifft sie mit dem Geheimnis, der verbündeten Person und beiden Schlüsseln ein, erscheint Forlorne allein, und ihre Merkmale <strong>An Furcht laben</strong> und <strong>Schreckenerregend</strong> stehen ihr dort nicht zur Verfügung."
+            },
+            "AllyHope": "Hoffnung der verbündeten Person",
+            "SpendHope": "1 Hoffnung aus dem Vorrat der verbündeten Person einsetzen",
+            "RefillHope": "Neue Szene mit Forlorne: auf 3 auffüllen",
+            "PreparedTitle": "Gut vorbereitet eintreffen",
+            "Prepared": {
+                "secret": "Das Geheimnis ist bekannt",
+                "ally": "Die verbündete Person steht ihnen bei",
+                "key1": "Schlüssel zum Sieg 1 in der Hand",
+                "key2": "Schlüssel zum Sieg 2 in der Hand"
+            },
+            "AllPrepared": "Forlorne erscheint allein. „An Furcht laben“ und „Schreckenerregend“ stehen hier nicht zur Verfügung.",
+            "WhisperTitle": "Ein Geheimnis flüstern",
+            "WhisperPlaceholder": "Ein Geheimnis, das Forlorne verbirgt, über ihre Vergangenheit oder ihre Herrschaft …",
+            "Whisper": "Der SL zuflüstern",
+            "Whispered": "Dein Geheimnis hat die SL erreicht.",
+            "SecretsTitle": "Geflüsterte Geheimnisse ({n})",
+            "NoSecrets": "Noch niemand hat ein Geheimnis geflüstert.",
+            "ForgetSecret": "Dieses Geheimnis entfernen",
+            "NoJournal": "Die Deutung wurde noch nicht niedergeschrieben.",
+            "ChatTitle": "Die Sterne wurden gedeutet",
+            "Journal": {
+                "Name": "Die Deutung der Astromantie",
+                "Open": "Deutung öffnen",
+                "Art": "Himmelsauge",
+                "Intro": "Von der Spitze des Himmelsauges aus richtet die Astromantie den Blick in den Nachthimmel und lenkt die Aufmerksamkeit der Gruppe auf fünf Sternbilder.",
+                "Rules": "Die Offenbarungen der Astromantie (Hope & Fear)",
+                "Secrets": "Geflüsterte Geheimnisse (SL)",
+                "SecretsIntro": "Geheimnisse, die Forlorne in der Vorstellung der Spielenden verbirgt. Wähle eines als Inspiration für das Geheimnis, das die Gruppe aufdecken wird."
+            }
+        },
+        "Villain": {
+            "Title": "Schurkin erschaffen",
+            "Kicker": "Die Werdrachenkönigin",
+            "Queen": "Forlorne Lykona",
+            "RulesLink": "Forlorne gemeinsam erschaffen",
+            "SessionZero": "Vorbereitungsrunde",
+            "SetupTitle": "Erschafft Forlorne gemeinsam",
+            "SetupIntro": "Vor der Charaktererstellung erschafft der Tisch die Werdrachenkönigin. Geht reihum: Wer dran ist, öffnet eine Frage, liest sie laut vor und beantwortet sie. Die anderen können Folgefragen stellen, und eine Frage darf weitergegeben oder abgelegt werden.",
+            "Method": "Wie Fragen ausgewählt werden",
+            "Mode": {
+                "slips": "Gefaltete Zettel",
+                "slipsHint": "Ausgeschnitten, gefaltet und auf dem Tisch verstreut. Alle ziehen reihum einen.",
+                "roll": "Würfeltabelle",
+                "rollHint": "Würfle 1W4 (Zehner) und 1W10 (Einer). Bereits verwendete Fragen werden neu gewürfelt."
+            },
+            "TotalSlips": "Zettel auf dem Tisch",
+            "TotalRoll": "Zu beantwortende Fragen",
+            "Seating": "Rund um den Tisch",
+            "SeatingHint": "Beginnend mit der Person links von der SL. Entferne das Häkchen bei allen, die nicht mitspielen.",
+            "Start": "Beginnen",
+            "WaitSetup": "Die SL deckt den Tisch …",
+            "Progress": "{n} beantwortet",
+            "SkipTurn": "Überspringen",
+            "Reseat": "Verbundene Spielende an den Tisch setzen",
+            "YourTurn": "Du bist dran: Nimm einen Zettel vom Tisch",
+            "YourTurnRoll": "Du bist dran: Würfle eine Frage aus",
+            "TheirTurn": "{name} wählt die nächste Frage",
+            "Answering": "{name} antwortet",
+            "Roll": "1W4 + 1W10 würfeln",
+            "RollHint": "{n} von 40 Fragen verwendet.",
+            "Rolled": "Schurkin erschaffen: Frage {n}",
+            "RolledUsed": "Schurkin erschaffen: {n} wurde bereits verwendet, es wird neu gewürfelt",
+            "Rerolled": "Bereits verwendet: {rolls}",
+            "AnswerPlaceholder": "Lies die Frage laut vor und beantworte sie dann …",
+            "Answer": "Antworten",
+            "Pass": "Weitergeben an",
+            "Discard": "Ablegen",
+            "Thinking": "{name} antwortet gerade …",
+            "FollowUps": "Folgefragen",
+            "FollowUpPlaceholder": "Stelle eine Folgefrage …",
+            "FollowAnswerPlaceholder": "Antwort (optional) …",
+            "Ask": "Fragen",
+            "Finish": "Abschließen",
+            "Resume": "Zurück an den Tisch",
+            "Reset": "Neu beginnen",
+            "ResetConfirm": "Alle Antworten löschen und „Schurkin erschaffen“ neu beginnen? Ein bereits geschriebenes Journal bleibt erhalten.",
+            "DoneKicker": "So erzählt es der Tisch",
+            "DoneTitle": "Die Werdrachenkönigin",
+            "DoneIntro": "Der Tisch hat {n} Fragen beantwortet. Weiter geht es mit der Charaktererstellung.",
+            "WriteJournal": "In ein Journal schreiben",
+            "JournalWritten": "In das Journal „{name}“ geschrieben.",
+            "Known": "Was Whelvia weiß",
+            "Discarded": "Abgelegt",
+            "EditAnswer": "Antwort bearbeiten",
+            "Save": "Speichern",
+            "NothingYet": "Noch keine Frage beantwortet.",
+            "NoSeats": "Setze mindestens eine Person an den Tisch.",
+            "Journal": {
+                "Name": "Forlorne Lykona, wie der Tisch sie erzählt",
+                "Art": "Forlorne Lykona",
+                "Dossier": "Die Werdrachenkönigin",
+                "Intro": "In der Vorbereitungsrunde gemeinsam mit „Schurkin erschaffen“ entworfen."
+            }
+        }
+    }
+}
