@@ -11,7 +11,7 @@ A Foundry VTT module for running the **Reign of the Weredragon** campaign frame 
 - [**Daggerheart: Hope & Fear**](https://www.foundryvtt.store/products/daggerheart-hope-and-fear) module (`daggerheart-hope-and-fear`) **0.1.1 or later**: provides Forlorne Lykona and the weredrake (its **Adversaries** compendium), Lady Lavender's Longsword and the Zoetrope of the Bright Bacchanal (its campaign frame items), the art (Forlorne, the weredrake, the Astromancer, Lady Lavender's Longsword, the Zoetrope) and the rulebook pages this module links to. This module doesn't include any of that art. With an older Hope & Fear the GM gets a warning to update it.
 - Optional: [**Dice So Nice**](https://foundryvtt.com/packages/dice-so-nice) for 3D dice in both apps
 
-This module conflicts with the other campaign frame modules (`dh-hotpot`, `dh-5banners`, `dh-horizon`). Run one campaign frame at a time.
+This module conflicts with the other campaign frame modules (`dh-potluck`, `dh-5banners`, `dh-horizon`). Run one campaign frame at a time.
 
 ## Installation
 

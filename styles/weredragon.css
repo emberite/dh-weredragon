@@ -1455,7 +1455,7 @@
 
 /* ==========================================================================
    Compendium sidebar: the weredragon cover behind the module's folder,
-   like the Core Rulebook and Hotpot modules do for their own compendiums
+   like the Core Rulebook and Potluck modules do for their own compendiums
    ========================================================================== */
 #compendium ol.subdirectory:has(> li[data-pack^="dh-weredragon."]) {
   background-color: #120f2a;
